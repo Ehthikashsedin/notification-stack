@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.user-details {
+  display: flex;
+  align-items: center;
+}
+
+.user-name {
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #999;
+}
+
+.avatar-fallback {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #eee;
+  border: 1px solid #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.badge {
+  background: #ff0000;
+  color: white;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.alert {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #999;
+}
+
+.alert-success { background: #dff0d8; color: #3c763d; border-color: #d6e9c6; }
+.alert-error { background: #f2dede; color: #a94442; border-color: #ebccd1; }
+.alert-warning { background: #fcf8e3; color: #8a6d3b; border-color: #faebcc; }
+.alert-info { background: #d9edf7; color: #31708f; border-color: #bce8f1; }
+
+.notification-actions {
+  text-align: right;
+}
+
+.button {
+  background: #eee;
+  color: #333;
+  border: 1px solid #999;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #ddd;
+}
